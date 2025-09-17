@@ -38,7 +38,7 @@ function Cabecalho1() {
 
           <div className='flex flex-row justify-end items-center w-15 md:w-25 lg:w-75'>
 
-            <Link to="/meuperfil" className='w-3 h-3 mb-3 md:w-5 h-5 lg:mr-25'><img src="/assets/imgs/vetorSelfRoxo.png" alt="Vetor Self" /></Link>
+            <Link to="/login" className='w-3 h-3 mb-3 md:w-5 h-5 lg:mr-25'><img src="/assets/imgs/vetorSelfRoxo.png" alt="Vetor Self" /></Link>
 
             <Link to="/carrinho" className='w-6 h-6 md:w-10 h-10 mt-2'><img src="/assets/imgs/vetorCarrinhoRoxo.png" alt="Vetor Carrinho" /></Link>
 

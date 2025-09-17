@@ -1,0 +1,199 @@
+
+@font-face {
+    font-family: "neubau";
+    src: url("../public/assets/fonts/neubau-pro/NeubauPro.ttf");
+}
+
+
+@font-face {
+    font-family: "placard";
+    src: url("../public/assets/fonts/placard-mt-std/PlacardMTStdCondensed.OTF");
+}
+
+
+@font-face {
+    font-family: "sf";
+    src: url("../public/assets/fonts/sf-compact-text/sf-compact-text-heavy-58646f645b774.otf");
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #f8f8f8;
+
+}
+
+/* Header */
+header {
+    background: #6A1B9A;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+header nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+.icons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Form Container */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container {
+    background: url("assets/fundoVerde.png") center/cover no-repeat;
+
+    border-radius: 15px;
+    padding: 2rem;
+    width: 500px;
+    text-align: left;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-logo {
+    display: block;
+    margin: 0 auto 1rem auto;
+    width: 50px;
+}
+
+h2 {
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+p {
+    color: white;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+label {
+    color: #EAE8E2;
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+input {
+    padding: 0.6rem;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 100%;
+    background: #EAE8E2;
+
+    font-family: "";
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    width: 100%;
+}
+
+.show-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.btn-cadastrar {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-cadastrar:hover {
+    background: #c2185b;
+}
+
+.login-text {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.login-text a {
+    color: #004aad;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+footer {
+    background: #6A1B9A;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+.social {
+    text-align: right;
+}
+
+.social-icons a {
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+}

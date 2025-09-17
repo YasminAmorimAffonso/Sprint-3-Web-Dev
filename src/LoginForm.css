@@ -1,0 +1,187 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #f8f8f8;
+}
+
+/* Header */
+header {
+    background: #6A1B9A;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+header nav a {
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+
+.icons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Login Container */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-container {
+    background: url("/public/assets/imgs/fundoRosa.png") center/cover no-repeat;
+    background-color: #ff7eb3;
+    border-radius: 15px;
+    padding: 2rem;
+    width: 500px;
+    text-align: left;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.form-logo {
+    display: block;
+    margin: 0 auto 1rem auto;
+    width: 50px;
+}
+
+h2 {
+    color: white;
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 0.3rem;
+}
+
+p {
+    color: white;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+label {
+    color: white;
+    font-size: 0.9rem;
+    margin-left: 5px;
+}
+
+input {
+    padding: 0.6rem;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 100%;
+    background: white;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    width: 100%;
+}
+
+.show-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+.forgot {
+    text-align: right;
+    font-size: 0.85rem;
+    color: white;
+    text-decoration: underline;
+}
+
+.btn-login {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 0.7rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #388E3C;
+}
+
+.signup-text {
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.signup-text a {
+    color: #b00020;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #6A1B9A;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: white;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}
+
+.social {
+    text-align: right;
+}
+
+.social-icons a {
+    margin-left: 0.5rem;
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+}
