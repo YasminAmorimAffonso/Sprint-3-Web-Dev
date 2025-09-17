@@ -1,0 +1,28 @@
+
+
+@import "tailwindcss";
+
+
+
+#footer-rodape1 {
+
+    background-image: url("../../public/assets/imgs/fundoRoxo.png");
+
+    #p-rodape1 {
+
+        color: #E3E0DC;
+
+        font-family: "neubau";
+
+    }
+
+
+    #titulo-rodape1 {
+
+        color: #E3E0DC;
+
+        font-family: "placard";
+
+    }
+
+}

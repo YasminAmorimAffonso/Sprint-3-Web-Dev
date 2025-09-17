@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+.body-home {
+
+    margin: 0px;
+
+    display: flex;
+
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+
+}
+
+
+#sec1-home {
+
+    background-image: url("/assets/imgs/fundoRoxo.png");
+
+    background-repeat: no-repeat;
+    overflow: hidden;
+    margin: 0px;
+
+}
+
+
+#pg-home {
+
+    font-family: "neubau";
+
+    color: #4B1970;
+
+}
+
+#h3-home {
+
+    font-family: "placard";
+
+    color: #4B1970;
+
+}
+
+
+
+#link-home {
+
+    background-image: url("/public/assets/imgs/fundoRoxo.png");
+
+    font-family: "placard";
+
+    color: #E3E0DC;
+
+
+}
+
+
+#card-home {
+
+    background-image: url("/public/assets/imgs/fundoVerde.png");
+
+
+}
+
+
+
+#t-home {
+
+    font-family: "neubau";
+
+    color: #E3E0DC;
+
+}
+
+#p-home {
+
+    font-family: "neubau";
+
+    color: #E3E0DC;
+
+}
+
+#ultSec-home {
+
+    background-image: url("/public/assets/imgs/fundoVerde.png");
+
+}
+
+#tUlt-home {
+
+    color: #E3E0DC;
+
+    font-family: "placard";
+
+}
